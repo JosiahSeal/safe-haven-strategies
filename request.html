@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>(function(d){d.className=(matchMedia('(hover:hover) and (pointer:fine)').matches&&innerWidth>=900?'fine':'lite')+' js'})(document.documentElement)</script>
+<title>Request a visit | Safe Haven Strategies</title>
+<meta name="description" content="Request a home inspection, a test or building work in Martensdale and the Des Moines area.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Request a visit | Safe Haven Strategies">
+<meta property="og:description" content="Request a home inspection, a test or building work in Martensdale and the Des Moines area.">
+<meta property="og:image" content="https://josiahseal.github.io/safe-haven-strategies/img/share.jpg">
+<link rel="icon" href="img/mark.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@800&family=Nunito+Sans:opsz,wght@6..12,400..800&display=swap">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="top"><a class="top__name" href="index.html"><img src="img/mark.webp" width="420" height="312" alt=""><span>Safe Haven <i>Strategies</i></span></a>
+<nav class="top__nav" aria-label="Pages"><a href="inspections.html">Inspections</a><a href="testing.html">Testing</a><a href="building.html">Building</a><a href="about.html">About</a></nav>
+<a class="top__tel" href="tel:+15157243614">(515) 724-3614</a><a class="btn btn--go top__req" href="#req">Request a visit</a>
+<details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="inspections.html">Inspections</a><a href="testing.html">Testing</a><a href="building.html">Building</a><a href="about.html">About</a><a href="request.html">Request a visit</a></nav></details></header>
+<main>
+
+<section class="ask"><div class="ask__say"><h1>Which house?</h1><p>Fill this in, or just call. Michael gets back to you to set the time.</p>
+<div class="acts"><a class="btn" href="tel:+15157243614">Call (515) 724-3614</a><a class="btn" href="mailto:safehavenstrategiesllc@gmail.com?subject=Question%20about%20a%20house">Email Michael</a></div></div>
+<form id="req" onsubmit="return false" novalidate>
+<fieldset data-f="side"><legend>What do you need?</legend><div class="chips chips--two"><label><input type="radio" name="side" value="inspect"><span>Inspection or test</span></label><label><input type="radio" name="side" value="build"><span>Building work</span></label></div><p class="err" hidden></p></fieldset>
+<fieldset data-f="job" class="jobs" data-side="inspect" hidden><legend>Which one?</legend><div class="chips"><label><input type="radio" name="job" value="buyer"><span>Buyer inspection</span></label><label><input type="radio" name="job" value="seller"><span>Seller inspection</span></label><label><input type="radio" name="job" value="radon"><span>Radon test</span></label><label><input type="radio" name="job" value="mold"><span>Mold test</span></label><label><input type="radio" name="job" value="air"><span>Air test</span></label><label><input type="radio" name="job" value="lead"><span>Lead test</span></label></div><p class="err" hidden></p></fieldset>
+<fieldset data-f="job2" class="jobs" data-side="build" hidden><legend>Which one?</legend><div class="chips"><label><input type="radio" name="job2" value="LP SmartSide siding"><span>LP SmartSide siding</span></label><label><input type="radio" name="job2" value="GenStone siding"><span>GenStone siding</span></label><label><input type="radio" name="job2" value="Interior trim or painting"><span>Interior trim or painting</span></label><label><input type="radio" name="job2" value="Remodeling"><span>Remodeling</span></label><label><input type="radio" name="job2" value="Addition"><span>Addition</span></label><label><input type="radio" name="job2" value="Garage"><span>Garage</span></label><label><input type="radio" name="job2" value="Deck"><span>Deck</span></label></div><p class="err" hidden></p></fieldset>
+<fieldset data-f="seen" class="jobs" data-side="build" hidden><legend>Did we inspect this home in the last 12 months?</legend><div class="chips chips--two"><label><input type="radio" name="seen" value="No"><span>No</span></label><label><input type="radio" name="seen" value="Yes"><span>Yes</span></label></div><p class="err" hidden></p><p class="note" id="stop" hidden>Then we can’t take building work there yet. <span class="ph">[Michael to confirm]</span> Questions? <a href="tel:+15157243614">Call (515) 724-3614</a></p></fieldset>
+<div class="f" data-f="addr"><label for="addr">Address of the house</label><input id="addr" name="addr" autocomplete="street-address"><p class="err" hidden></p></div>
+<div class="f" data-f="day"><label for="day">Day you want</label><input id="day" name="day" type="date"><p class="hint">Mon to Sat. We confirm the time with you.</p><p class="err" hidden></p></div>
+<div class="f" data-f="name"><label for="name">Your name</label><input id="name" name="name" autocomplete="name"><p class="err" hidden></p></div>
+<div class="f" data-f="phone"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel"><p class="err" hidden></p></div>
+<fieldset data-f="pay"><legend>How would you like to pay?</legend><div class="chips"><label><input type="radio" name="pay" value="Bank link"><span>Bank link</span></label><label><input type="radio" name="pay" value="Credit card"><span>Credit card</span></label><label><input type="radio" name="pay" value="Venmo"><span>Venmo</span></label></div><p class="hint">Just a choice. Nothing is charged here.</p><p class="err" hidden></p></fieldset>
+<button class="btn btn--go" id="send" disabled>Send request</button><noscript><p>This form needs scripts. Please call (515) 724-3614.</p></noscript></form>
+<div class="done" id="done" tabindex="-1" hidden><h2>This is the message Michael would get</h2><p>This is a demo, so nothing was sent.</p><dl id="mail"></dl><button class="btn" id="again" type="button">Start over</button></div></section>
+</main>
+<footer class="foot"><img src="img/logo.webp" width="400" height="381" alt="Safe Haven Strategies" loading="lazy" decoding="async">
+<div><h2>Hours</h2><p>Mon to Fri, 7:30 AM to 4:30 PM<br>Sat, 7:30 AM to 12:30 PM<br>Sunday closed</p></div>
+<div><h2>Where</h2><p>Martensdale, Des Moines, West Des Moines, Urbandale, Clive, Altoona, Indianola, Winterset, Osceola</p></div>
+<div><h2>Reach us</h2><p><a href="tel:+15157243614">(515) 724-3614</a><a href="mailto:safehavenstrategiesllc@gmail.com">safehavenstrategiesllc@gmail.com</a></p></div>
+<p class="foot__end">Safe Haven Strategies LLC, Martensdale, Iowa</p></footer>
+<nav class="dock" aria-label="Contact"><a href="tel:+15157243614">Call</a><a href="mailto:safehavenstrategiesllc@gmail.com?subject=Question%20about%20a%20house">Email</a><a class="go" href="#req">Request a visit</a></nav>
+<script src="site.js" defer></script>
+</body></html>
