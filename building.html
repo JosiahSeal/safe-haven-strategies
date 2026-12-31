@@ -15,27 +15,29 @@
 <link rel="icon" href="img/mark.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@800&family=Nunito+Sans:opsz,wght@6..12,400..800&display=swap">
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="site.css?v=2">
 </head>
 <body>
 <header class="top"><a class="top__name" href="index.html"><img src="img/mark.webp" width="420" height="312" alt=""><span>Safe Haven <i>Strategies</i></span></a>
 <nav class="top__nav" aria-label="Pages"><a href="inspections.html">Inspections</a><a href="testing.html">Testing</a><a href="building.html" aria-current=page>Building</a><a href="about.html">About</a></nav>
-<a class="top__tel" href="tel:+15157243614">(515) 724-3614</a><a class="btn btn--go top__req" href="request.html">Request a visit</a>
-<details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="inspections.html">Inspections</a><a href="testing.html">Testing</a><a href="building.html" aria-current=page>Building</a><a href="about.html">About</a><a href="request.html">Request a visit</a></nav></details></header>
+<a class="top__tel" href="tel:+15157243614">(515) 724-3614</a><a class="btn btn--go top__req" href="request.html?job=build">Request a visit</a>
+<details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="inspections.html">Inspections</a><a href="testing.html">Testing</a><a href="building.html" aria-current=page>Building</a><a href="about.html">About</a><a href="request.html?job=build">Request a visit</a></nav></details></header>
 <main>
 <section class="lead"><picture><source media="(max-width:700px)" srcset="img/e-s.webp"><img src="img/e.webp" width="1600" height="800" alt="A solid letter E covered in straight wood siding boards, lit from the side" fetchpriority="high"></picture>
-<div class="lead__in"><h1>Siding, trim and new rooms</h1><p>For homeowners in Martensdale and the Des Moines area.</p><div class="acts"><a class="btn btn--go" href="request.html">Request a visit</a><a class="btn" href="tel:+15157243614">Call (515) 724-3614</a><a class="btn" href="mailto:safehavenstrategiesllc@gmail.com?subject=Question%20about%20a%20house">Email Michael</a></div></div></section><aside class="gap"><p>We don’t do repair work on a home we inspected in the last 12 months. <span class="ph">[Michael to confirm]</span></p></aside>
+<div class="lead__in"><h1>Siding, trim and new rooms</h1><p>For homeowners in Martensdale and the Des Moines area.</p><div class="acts"><a class="btn btn--go" href="request.html?job=build">Request a visit</a><a class="btn" href="tel:+15157243614">Call (515) 724-3614</a><a class="btn" href="mailto:safehavenstrategiesllc@gmail.com?subject=Question%20about%20a%20house">Email Michael</a></div></div></section><aside class="gap"><p>We don’t do repair work on a home we inspected in the last 12 months. <span class="ph">[Michael to confirm]</span></p></aside>
 <section class="works"><article id="siding"><div><h2>Siding</h2><h3>LP SmartSide</h3><p>Wood siding made to take weather. Certified. <span class="ph">[certificate to confirm]</span></p><h3>GenStone</h3><p>The look of stacked stone, in panels.</p></div><figure class="photo "><figcaption><b>[photo]</b> LP SmartSide on a finished house</figcaption></figure><figure class="photo tight"><figcaption><b>[photo]</b> A GenStone wall, close</figcaption></figure></article>
 <article id="inside"><div><h2>Trim and paint</h2><p>Interior carpentry and painting, down to the last piece of trim.</p></div><figure class="photo "><figcaption><b>[photo]</b> A trimmed door, corner joint showing</figcaption></figure><figure class="photo tight"><figcaption><b>[photo]</b> A painted room</figcaption></figure></article>
 <article id="bigger"><div><h2>Bigger jobs</h2><ul class="plain"><li>Remodeling</li><li>Additions</li><li>Garages</li><li>Decks</li></ul></div><figure class="photo "><figcaption><b>[photo]</b> An addition or a garage</figcaption></figure><figure class="photo tight"><figcaption><b>[photo]</b> A deck</figcaption></figure></article></section>
-<section class="say"><blockquote><p>From concrete to light switch cover and door knobs.</p></blockquote><p class="by">Michael, on Facebook</p></section>
-<section class="close"><h2>Which house?</h2><p>Send the address and the day you want.</p><div class="acts"><a class="btn btn--go" href="request.html">Request a visit</a><a class="btn" href="tel:+15157243614">Call (515) 724-3614</a><a class="btn" href="mailto:safehavenstrategiesllc@gmail.com?subject=Question%20about%20a%20house">Email Michael</a></div></section>
+<section class="wall wall--room"><picture class=bg><source media="(max-width:700px)" srcset="img/room-s.webp" width="900" height="1000"><img src="img/room.webp" width="1600" height="800" alt="" loading="lazy" decoding="async"></picture><div><blockquote><p>“From concrete to light switch cover and door knobs.”</p></blockquote><p class="by">Michael’s words, from Facebook</p></div></section>
+<section class="close"><div class="door"><picture><source media="(max-width:700px)" srcset="img/door-s.webp" width="1000" height="760"><img src="img/door.webp" width="1600" height="900" alt="A front door at night, a flashlight on the house number plate" loading="lazy" decoding="async"></picture><b class="plate-no" id="plate" aria-hidden="true">?</b></div>
+<form class="which" id="which" action="request.html"><input type="hidden" name="job" value="build"><h2><label for="house">Which house?</label></h2><input id="house" autocomplete="street-address" placeholder="Type the address"><button class="btn btn--go">Pick a day</button>
+<p>Or call <a href="tel:+15157243614">(515) 724-3614</a></p></form></section>
 </main>
 <footer class="foot"><img src="img/logo.webp" width="400" height="381" alt="Safe Haven Strategies" loading="lazy" decoding="async">
 <div><h2>Hours</h2><p>Mon to Fri, 7:30 AM to 4:30 PM<br>Sat, 7:30 AM to 12:30 PM<br>Sunday closed</p></div>
 <div><h2>Where</h2><p>Martensdale, Des Moines, West Des Moines, Urbandale, Clive, Altoona, Indianola, Winterset, Osceola</p></div>
 <div><h2>Reach us</h2><p><a href="tel:+15157243614">(515) 724-3614</a><a href="mailto:safehavenstrategiesllc@gmail.com">safehavenstrategiesllc@gmail.com</a></p></div>
 <p class="foot__end">Safe Haven Strategies LLC, Martensdale, Iowa</p></footer>
-<nav class="dock" aria-label="Contact"><a href="tel:+15157243614">Call</a><a href="mailto:safehavenstrategiesllc@gmail.com?subject=Question%20about%20a%20house">Email</a><a class="go" href="request.html">Request a visit</a></nav>
-<script src="site.js" defer></script>
+<nav class="dock" aria-label="Contact"><a href="tel:+15157243614">Call</a><a href="mailto:safehavenstrategiesllc@gmail.com?subject=Question%20about%20a%20house">Email</a><a class="go" href="request.html?job=build">Request a visit</a></nav>
+<script src="site.js?v=2" defer></script>
 </body></html>

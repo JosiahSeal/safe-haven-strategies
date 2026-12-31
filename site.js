@@ -13,21 +13,36 @@ if(hero){
   var t=$('.torch'),go=function(){setTimeout(function(){if(!touched)set(true)},1700)};
   if(t.complete)go();else{t.addEventListener('load',go);t.addEventListener('error',go)}
 }
-/* request form. Demo: nothing is sent, nothing is stored. */
+/* what we look at: the light goes to the part you pick */
+var parts=$$('#parts button');
+if(parts.length){
+  var spot=$('.house i'),aim=function(b){parts.forEach(function(x){x.setAttribute('aria-pressed',x===b)});spot.style.setProperty('--x',b.dataset.x/3+'%');spot.style.setProperty('--y',b.dataset.y/4.8+'%')};
+  parts.forEach(function(b){b.addEventListener('click',function(){aim(b)});if(document.documentElement.classList.contains('fine'))b.addEventListener('pointerenter',function(){aim(b)})});
+  aim(parts[0]);
+}
+/* which house: the number goes on the plate, the address goes along to the request page (never in the link) */
+var w=$('#which'),keep=function(v){try{if(v===undefined){v=sessionStorage.getItem('house');sessionStorage.removeItem('house');return v||''}sessionStorage.setItem('house',v)}catch(e){return ''}};
+if(w){
+  var h=$('#house'),show=function(){var n=(h.value.match(/^\s*(\d{1,5})/)||[])[1];$('#plate').textContent=n||'?';$('#plate').classList.toggle('long',!!n&&n.length>4)};
+  h.addEventListener('input',show);show();w.addEventListener('submit',function(){keep(h.value.trim())});
+}
+/* request form. Demo: nothing is sent, the address is held only until this page opens. */
 var f=$('#req');if(!f)return;
 var send=$('#send'),done=$('#done'),stop=$('#stop');send.disabled=false;
 var val=function(n){var r=f.elements[n];return r?(r.value||'').trim():''};
 var box=function(n){return $('[data-f="'+n+'"]',f)};
 function err(n,m){var b=box(n),e=$('.err',b);b.classList.toggle('bad',!!m);e.hidden=!m;e.textContent=m||''}
 function sync(){var s=val('side');$$('.jobs',f).forEach(function(j){j.hidden=j.dataset.side!==s});
-  var no=s==='build'&&val('seen')==='Yes';stop.hidden=!no;send.disabled=no}
+  var no=s==='build'&&val('seen')==='Yes';stop.hidden=!no;send.disabled=no;send.hidden=no;$$('.f,[data-f=pay]',f).forEach(function(x){x.hidden=no})}
 f.addEventListener('change',function(e){sync();var b=e.target.closest('[data-f]');if(b)err(b.dataset.f,'')});
 f.addEventListener('input',function(e){var b=e.target.closest('[data-f]');if(b)err(b.dataset.f,'')});
 var iso=function(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)};
 $('#day').min=iso(new Date());
 var pick=new URLSearchParams(location.search).get('job'),r=pick&&$$('[name=job]',f).filter(function(x){return x.value===pick})[0];
 if(r){$('[name=side][value=inspect]',f).checked=true;r.checked=true}
+if(pick==='build')$('[name=side][value=build]',f).checked=true;
 sync();
+var was=keep();if(was)$('#addr').value=was;
 f.addEventListener('submit',function(e){e.preventDefault();var s=val('side'),bad=[];
   function need(n,ok,m){err(n,ok?'':m);if(!ok)bad.push(n)}
   need('side',s,'Pick one.');

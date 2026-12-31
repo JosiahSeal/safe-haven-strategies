@@ -15,7 +15,7 @@
 <link rel="icon" href="img/mark.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@800&family=Nunito+Sans:opsz,wght@6..12,400..800&display=swap">
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="site.css?v=2">
 </head>
 <body>
 <header class="top"><a class="top__name" href="index.html"><img src="img/mark.webp" width="420" height="312" alt=""><span>Safe Haven <i>Strategies</i></span></a>
@@ -24,15 +24,17 @@
 <details class="menu"><summary>Menu</summary><nav aria-label="Menu"><a href="inspections.html">Inspections</a><a href="testing.html" aria-current=page>Testing</a><a href="building.html">Building</a><a href="about.html">About</a><a href="request.html">Request a visit</a></nav></details></header>
 <main>
 <section class="lead"><picture><source media="(max-width:700px)" srcset="img/m-s.webp"><img src="img/m.webp" width="1600" height="800" alt="The foot of a solid letter M with a brown damp line, lit from the side" fetchpriority="high"></picture>
-<div class="lead__in"><h1>Some problems you can’t see</h1><p>Radon, mold, air and lead testing by a certified tester.</p><div class="acts"><a class="btn btn--go" href="request.html">Request a visit</a><a class="btn" href="tel:+15157243614">Call (515) 724-3614</a><a class="btn" href="mailto:safehavenstrategiesllc@gmail.com?subject=Question%20about%20a%20house">Email Michael</a></div></div></section>
+<div class="lead__in"><h1>Some problems you can’t see</h1><p>Radon, mold, air and lead testing, Martensdale to Des Moines.</p><div class="acts"><a class="btn btn--go" href="request.html">Request a visit</a><a class="btn" href="tel:+15157243614">Call (515) 724-3614</a><a class="btn" href="mailto:safehavenstrategiesllc@gmail.com?subject=Question%20about%20a%20house">Email Michael</a></div></div></section>
 <section class="tests">
-<article id="radon"><h2>Radon</h2><div><p>A gas with no color and no smell. It comes up out of the ground. The EPA puts every county in Iowa in its highest radon zone.</p><span class="ph">[how long the test takes]</span><a class="more" href="request.html?job=radon">Request a radon test</a></div></article>
-<article id="mold"><h2>Mold</h2><div><p>It grows where water gets in, often behind something. A test tells you what is there.</p><span class="ph">[what the test covers]</span><a class="more" href="request.html?job=mold">Request a mold test</a></div></article>
-<article id="air"><h2>Air</h2><div><p>A sample of what you breathe indoors, so you know instead of guessing.</p><span class="ph">[what the test covers]</span><a class="more" href="request.html?job=air">Request an air test</a></div></article>
-<article id="lead"><h2>Lead</h2><div><p>Homes built before 1978 may have lead paint. Good to know before anyone sands a wall.</p><span class="ph">[what the test covers]</span><a class="more" href="request.html?job=lead">Request a lead test</a></div></article>
+<article id="radon"><div class="shot"><img src="img/slab.webp" width="1200" height="1000" alt="" loading="lazy" decoding="async"><h2>Radon</h2></div><div><p>A gas with no color and no smell. It comes up out of the ground. The EPA puts every county in Iowa in its highest radon zone.</p><span class="ph">[how long the test takes]</span><a class="more" href="request.html?job=radon">Request a radon test</a></div></article>
+<article id="mold"><div class="shot"><img src="img/mold.webp" width="1200" height="1000" alt="" loading="lazy" decoding="async"><h2>Mold</h2></div><div><p>It grows where water gets in, often behind something. A test tells you what is there.</p><span class="ph">[what the test covers]</span><a class="more" href="request.html?job=mold">Request a mold test</a></div></article>
+<article id="air"><div class="shot"><img src="img/air.webp" width="1200" height="1000" alt="" loading="lazy" decoding="async"><h2>Air</h2></div><div><p>A sample of what you breathe indoors, so you know instead of guessing.</p><span class="ph">[what the test covers]</span><a class="more" href="request.html?job=air">Request an air test</a></div></article>
+<article id="lead"><div class="shot"><img src="img/lead.webp" width="1200" height="1000" alt="" loading="lazy" decoding="async"><h2>Lead</h2></div><div><p>Homes built before 1978 may have lead paint. Good to know before anyone sands a wall.</p><span class="ph">[what the test covers]</span><a class="more" href="request.html?job=lead">Request a lead test</a></div></article>
 </section>
 <section class="pair pair--one"><article><h2>How it goes</h2><p>Tell us the address and the test. We set it up, then explain the result in plain words. Tester certified. <span class="ph">[certificate number]</span></p></article><figure class="photo "><figcaption><b>[photo]</b> Michael setting up a test</figcaption></figure></section>
-<section class="close"><h2>Which house?</h2><p>Send the address and the day you want.</p><div class="acts"><a class="btn btn--go" href="request.html">Request a visit</a><a class="btn" href="tel:+15157243614">Call (515) 724-3614</a><a class="btn" href="mailto:safehavenstrategiesllc@gmail.com?subject=Question%20about%20a%20house">Email Michael</a></div></section>
+<section class="close"><div class="door"><picture><source media="(max-width:700px)" srcset="img/door-s.webp" width="1000" height="760"><img src="img/door.webp" width="1600" height="900" alt="A front door at night, a flashlight on the house number plate" loading="lazy" decoding="async"></picture><b class="plate-no" id="plate" aria-hidden="true">?</b></div>
+<form class="which" id="which" action="request.html"><h2><label for="house">Which house?</label></h2><input id="house" autocomplete="street-address" placeholder="Type the address"><button class="btn btn--go">Pick a day</button>
+<p>Or call <a href="tel:+15157243614">(515) 724-3614</a></p></form></section>
 </main>
 <footer class="foot"><img src="img/logo.webp" width="400" height="381" alt="Safe Haven Strategies" loading="lazy" decoding="async">
 <div><h2>Hours</h2><p>Mon to Fri, 7:30 AM to 4:30 PM<br>Sat, 7:30 AM to 12:30 PM<br>Sunday closed</p></div>
@@ -40,5 +42,5 @@
 <div><h2>Reach us</h2><p><a href="tel:+15157243614">(515) 724-3614</a><a href="mailto:safehavenstrategiesllc@gmail.com">safehavenstrategiesllc@gmail.com</a></p></div>
 <p class="foot__end">Safe Haven Strategies LLC, Martensdale, Iowa</p></footer>
 <nav class="dock" aria-label="Contact"><a href="tel:+15157243614">Call</a><a href="mailto:safehavenstrategiesllc@gmail.com?subject=Question%20about%20a%20house">Email</a><a class="go" href="request.html">Request a visit</a></nav>
-<script src="site.js" defer></script>
+<script src="site.js?v=2" defer></script>
 </body></html>

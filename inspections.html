@@ -15,7 +15,7 @@
 <link rel="icon" href="img/mark.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@800&family=Nunito+Sans:opsz,wght@6..12,400..800&display=swap">
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="site.css?v=2">
 </head>
 <body>
 <header class="top"><a class="top__name" href="index.html"><img src="img/mark.webp" width="420" height="312" alt=""><span>Safe Haven <i>Strategies</i></span></a>
@@ -27,16 +27,19 @@
 <div class="lead__in"><h1>Know the house before you sign</h1><p>Buyer and seller home inspections, Martensdale to Des Moines.</p><div class="acts"><a class="btn btn--go" href="request.html">Request a visit</a><a class="btn" href="tel:+15157243614">Call (515) 724-3614</a><a class="btn" href="mailto:safehavenstrategiesllc@gmail.com?subject=Question%20about%20a%20house">Email Michael</a></div></div></section>
 <section class="pair"><article id="buyer"><h2>Buying</h2><p>We go through the house and walk you through what we find, in plain words.</p><figure class="photo "><figcaption><b>[photo]</b> Michael on an inspection</figcaption></figure></article>
 <article id="seller"><h2>Selling</h2><p>Hear about the problems before a buyer does, while there is still time to decide.</p><figure class="photo "><figcaption><b>[photo]</b> A page from a real report</figcaption></figure></article></section>
-<section class="looks"><h2>What we look at</h2><p>We follow the InterNACHI standards of practice.</p>
-<ul><li>Roof</li><li>Outside walls</li><li>Foundation</li><li>Heating</li><li>Cooling</li><li>Plumbing</li><li>Electrical</li><li>Attic</li><li>Doors and windows</li></ul></section>
-<section class="review" id="review"><h2>What a customer said</h2><p class="stars" aria-label="5 out of 5 stars">★★★★★</p><blockquote>
-<p>I highly recommend Safe Haven Strategies for a home inspection!!!! He was incredibly thorough from start to finish on a shop inspection for us. He walked us through the entire process and explained everything for us that was easy to understand (I'm NO expert in electrical or plumbing). He uncovered major issues that would have been easily missed for the average Joe. His attention to detail was impressive. We received our inspection on paper with so many photos that was easy to read! I felt he had our best interest first! He was friendly, professional, knowledgeable, honest and so easy to talk to!! I can't say enough good things about Michael!</p></blockquote><p class="by">Kendra Grim, 5 stars on Google</p></section>
+<section class="looks"><header><h2>What we look at</h2><p>We follow the InterNACHI standards of practice.</p></header>
+<div class="house"><img src="img/house.webp" width="1600" height="1000" alt="A small white house at night" loading="lazy" decoding="async"><i aria-hidden="true"></i></div>
+<ul id="parts"><li><button type="button" data-x="55" data-y="36">Roof</button></li><li><button type="button" data-x="17" data-y="60">Outside walls</button></li><li><button type="button" data-x="25" data-y="78">Foundation</button></li><li><button type="button" data-x="65" data-y="22">Heating</button></li><li><button type="button" data-x="90" data-y="73">Cooling</button></li><li><button type="button" data-x="77" data-y="68">Plumbing</button></li><li><button type="button" data-x="59" data-y="57">Electrical</button></li><li><button type="button" data-x="25" data-y="32">Attic</button></li><li><button type="button" data-x="51" data-y="63">Doors and windows</button></li></ul></section>
+<section class="desk desk--one" id="review"><picture class=bg><source media="(max-width:700px)" srcset="img/desk-s.webp" width="900" height="1400"><img src="img/desk.webp" width="1600" height="900" alt="" loading="lazy" decoding="async"></picture><div class="sheet"><h2>What a customer said</h2><p class="stars" aria-label="5 out of 5 stars">★★★★★</p><blockquote>
+<p>I highly recommend Safe Haven Strategies for a home inspection!!!! He was incredibly thorough from start to finish on a shop inspection for us. He walked us through the entire process and explained everything for us that was easy to understand (I'm NO expert in electrical or plumbing). He uncovered major issues that would have been easily missed for the average Joe. His attention to detail was impressive. We received our inspection on paper with so many photos that was easy to read! I felt he had our best interest first! He was friendly, professional, knowledgeable, honest and so easy to talk to!! I can't say enough good things about Michael!</p></blockquote><p class="by">Kendra Grim, 5 stars on Google</p></div></section>
 <section class="asks"><h2>People ask</h2>
 <details><summary>Can my house fail?</summary><p>No. We do not fail a home. We find deficiencies and annotate them in the report.</p></details>
 <details><summary>What if the sale falls through?</summary><p>We put our clients first. Even if the sale does not go through.</p></details>
 <details><summary>When do I get the report?</summary><p><span class="ph">[How soon the report comes]</span></p></details>
 <details><summary>Will you fix what you find?</summary><p>No. We don’t do repair work on a home we inspected in the last 12 months. <span class="ph">[Michael to confirm]</span></p></details></section>
-<section class="close"><h2>Which house?</h2><p>Send the address and the day you want.</p><div class="acts"><a class="btn btn--go" href="request.html">Request a visit</a><a class="btn" href="tel:+15157243614">Call (515) 724-3614</a><a class="btn" href="mailto:safehavenstrategiesllc@gmail.com?subject=Question%20about%20a%20house">Email Michael</a></div></section>
+<section class="close"><div class="door"><picture><source media="(max-width:700px)" srcset="img/door-s.webp" width="1000" height="760"><img src="img/door.webp" width="1600" height="900" alt="A front door at night, a flashlight on the house number plate" loading="lazy" decoding="async"></picture><b class="plate-no" id="plate" aria-hidden="true">?</b></div>
+<form class="which" id="which" action="request.html"><h2><label for="house">Which house?</label></h2><input id="house" autocomplete="street-address" placeholder="Type the address"><button class="btn btn--go">Pick a day</button>
+<p>Or call <a href="tel:+15157243614">(515) 724-3614</a></p></form></section>
 </main>
 <footer class="foot"><img src="img/logo.webp" width="400" height="381" alt="Safe Haven Strategies" loading="lazy" decoding="async">
 <div><h2>Hours</h2><p>Mon to Fri, 7:30 AM to 4:30 PM<br>Sat, 7:30 AM to 12:30 PM<br>Sunday closed</p></div>
@@ -44,5 +47,5 @@
 <div><h2>Reach us</h2><p><a href="tel:+15157243614">(515) 724-3614</a><a href="mailto:safehavenstrategiesllc@gmail.com">safehavenstrategiesllc@gmail.com</a></p></div>
 <p class="foot__end">Safe Haven Strategies LLC, Martensdale, Iowa</p></footer>
 <nav class="dock" aria-label="Contact"><a href="tel:+15157243614">Call</a><a href="mailto:safehavenstrategiesllc@gmail.com?subject=Question%20about%20a%20house">Email</a><a class="go" href="request.html">Request a visit</a></nav>
-<script src="site.js" defer></script>
+<script src="site.js?v=2" defer></script>
 </body></html>
